@@ -5,6 +5,7 @@
       "@/*": ["./src/*"]
     },
     "target": "es2023",
+    "allowJs": true,
     "lib": ["ES2023", "DOM"],
     "module": "esnext",
     "types": ["vite/client"],
